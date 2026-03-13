@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{C064BF99-1440-3FBF-8FE4-CE67FFC78F72}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>tests</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\projects\daw\DAW-AI\build\tests\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">tests.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\projects\daw\DAW-AI\build\tests\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">tests.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\projects\daw\DAW-AI\build\tests\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">tests.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\projects\daw\DAW-AI\build\tests\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">tests.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">tests</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;DEBUG=1;_DEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;DEBUG=1;_DEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>legacy_stdio_definitions.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>E:/projects/daw/DAW-AI/build/tests/Debug/tests.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>E:/projects/daw/DAW-AI/build/tests/Debug/tests.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>legacy_stdio_definitions.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>E:/projects/daw/DAW-AI/build/tests/Release/tests.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>E:/projects/daw/DAW-AI/build/tests/Release/tests.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>legacy_stdio_definitions.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>E:/projects/daw/DAW-AI/build/tests/MinSizeRel/tests.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>E:/projects/daw/DAW-AI/build/tests/MinSizeRel/tests.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;JUCE_MODAL_LOOPS_PERMITTED=1;JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1;NDEBUG=1;_NDEBUG=1;JUCE_MODULE_AVAILABLE_juce_core=1;JUCE_MODULE_AVAILABLE_juce_events=1;JUCE_MODULE_AVAILABLE_juce_data_structures=1;JUCE_MODULE_AVAILABLE_juce_gui_basics=1;JUCE_MODULE_AVAILABLE_juce_graphics=1;JUCE_MODULE_AVAILABLE_juce_audio_processors=1;JUCE_MODULE_AVAILABLE_juce_gui_extra=1;JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1;JUCE_MODULE_AVAILABLE_juce_audio_basics=1;JUCE_MODULE_AVAILABLE_juce_audio_devices=1;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\projects\daw\DAW-AI\tests\..;E:\projects\daw\DAW-AI\tests\..\src;E:\projects\daw\DAW-AI\JUCE\modules;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\VST3_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lv2;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\serd;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sord\src;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\sratom;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv;E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\format_types\LV2_SDK\lilv\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>legacy_stdio_definitions.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_core/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_events/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_data_structures/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_graphics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_gui_extra/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_processors_headless/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_basics/libs/VisualStudio2022/x64/MDd/$(Configuration);E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd;E:/projects/daw/DAW-AI/JUCE/modules/juce_audio_devices/libs/VisualStudio2022/x64/MDd/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>E:/projects/daw/DAW-AI/build/tests/RelWithDebInfo/tests.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>E:/projects/daw/DAW-AI/build/tests/RelWithDebInfo/tests.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\projects\daw\DAW-AI\tests\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule E:/projects/daw/DAW-AI/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/projects/daw/DAW-AI -BE:/projects/daw/DAW-AI/build --check-stamp-file E:/projects/daw/DAW-AI/build/tests/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.2\Templates\CTestScript.cmake.in;E:\projects\daw\DAW-AI\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\projects\daw\DAW-AI\build\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule E:/projects/daw/DAW-AI/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/projects/daw/DAW-AI -BE:/projects/daw/DAW-AI/build --check-stamp-file E:/projects/daw/DAW-AI/build/tests/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.2\Templates\CTestScript.cmake.in;E:\projects\daw\DAW-AI\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\projects\daw\DAW-AI\build\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule E:/projects/daw/DAW-AI/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/projects/daw/DAW-AI -BE:/projects/daw/DAW-AI/build --check-stamp-file E:/projects/daw/DAW-AI/build/tests/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.2\Templates\CTestScript.cmake.in;E:\projects\daw\DAW-AI\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\projects\daw\DAW-AI\build\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule E:/projects/daw/DAW-AI/tests/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/projects/daw/DAW-AI -BE:/projects/daw/DAW-AI/build --check-stamp-file E:/projects/daw/DAW-AI/build/tests/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CTest.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestTargets.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CTestUseLaunchers.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\DartConfiguration.tcl.in;C:\Program Files\CMake\share\cmake-4.2\Templates\CTestScript.cmake.in;E:\projects\daw\DAW-AI\build\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\projects\daw\DAW-AI\build\tests\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\test_main.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\engine\test_constants.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\engine\test_audio_engine.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\project\test_track.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ai\test_generation_job.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ai\test_acestep_client.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\test_prompt_panel_triggers.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\test_notification_manager.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_core\juce_core.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_core\juce_core_CompilationTime.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_events\juce_events.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_data_structures\juce_data_structures.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_gui_basics\juce_gui_basics.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_graphics\juce_graphics.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_graphics\juce_graphics_Harfbuzz.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_graphics\juce_graphics_Sheenbidi.c" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors\juce_audio_processors.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_gui_extra\juce_gui_extra.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\juce_audio_processors_headless.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\juce_audio_processors_headless_ara.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_processors_headless\juce_audio_processors_headless_lv2_libs.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_basics\juce_audio_basics.cpp" />
+    <ClCompile Include="E:\projects\daw\DAW-AI\JUCE\modules\juce_audio_devices\juce_audio_devices.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="E:\projects\daw\DAW-AI\build\ZERO_CHECK.vcxproj">
+      <Project>{26BD3BC5-2CC4-3B39-B622-2A3725A688B7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

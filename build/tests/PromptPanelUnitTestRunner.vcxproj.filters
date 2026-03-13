@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest_EndToEnd.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest_GenerateFlow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest_MockLog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest_AdditionalMappings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest_Validation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTest_FlowTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelUnitTestRunnerMain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="E:\projects\daw\DAW-AI\tests\ui\PromptPanelTestHelpers.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\projects\daw\DAW-AI\tests\ui\MockAcesStepClient.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\projects\daw\DAW-AI\tests\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{F699E05A-7AEC-3663-B417-FBC0D961C6FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{337700FD-2B2E-3ABF-B96A-F906A0FF039F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

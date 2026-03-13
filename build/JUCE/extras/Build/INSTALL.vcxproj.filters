@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\projects\daw\DAW-AI\build\CMakeFiles\ec87b130329bee96bd485c1f804817eb\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4B628D3C-B8C2-3F9D-AFE7-BD6DBB273AEE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

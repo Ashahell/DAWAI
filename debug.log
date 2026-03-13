@@ -1,0 +1,228 @@
+12:13:34.774 [INFO ] DAWAI: initialise() called
+12:13:34.776 [INFO ] DAWAI: Creating MainWindow...
+12:13:34.997 [INFO ] AudioEngine: Constructor called
+12:13:34.997 [INFO ] AudioEngine: Constructor complete
+12:13:35.021 [INFO ] AudioManager: initialize() called with initAudioDevice=false
+12:13:35.022 [INFO ] AudioManager: Skipping device initialization (initAudioDevice=false)
+12:13:35.022 [INFO ] AudioManager ready (no device)
+12:13:35.022 [INFO ] MainWindow: About to initialize audioEngine
+12:13:35.022 [INFO ] AudioEngine: initialize() called
+12:13:35.022 [INFO ] MainWindow: About to open audio device
+12:13:35.022 [INFO ] AudioEngine: openAudioDevice called
+12:13:35.023 [INFO ] AudioEngine: Checking available devices...
+12:13:35.025 [INFO ] AudioEngine: No current device set
+12:13:35.069 [INFO ] AudioEngine: Found 4 device types
+12:13:35.070 [INFO ] AudioEngine: Device type 'Windows Audio' has 3 devices
+12:13:35.070 [INFO ] AudioEngine:   - Speakers (Plantronics HD1)
+12:13:35.070 [INFO ] AudioEngine:   - Speakers (Realtek(R) Audio)
+12:13:35.070 [INFO ] AudioEngine:   - 27GL850 (NVIDIA High Definition Audio)
+12:13:35.070 [INFO ] AudioEngine: Device type 'Windows Audio (Exclusive Mode)' has 3 devices
+12:13:35.070 [INFO ] AudioEngine:   - Speakers (Plantronics HD1)
+12:13:35.070 [INFO ] AudioEngine:   - Speakers (Realtek(R) Audio)
+12:13:35.071 [INFO ] AudioEngine:   - 27GL850 (NVIDIA High Definition Audio)
+12:13:35.071 [INFO ] AudioEngine: Device type 'Windows Audio (Low Latency Mode)' has 3 devices
+12:13:35.071 [INFO ] AudioEngine:   - Speakers (Plantronics HD1)
+12:13:35.071 [INFO ] AudioEngine:   - Speakers (Realtek(R) Audio)
+12:13:35.071 [INFO ] AudioEngine:   - 27GL850 (NVIDIA High Definition Audio)
+12:13:35.071 [INFO ] AudioEngine: Device type 'DirectSound' has 4 devices
+12:13:35.071 [INFO ] AudioEngine:   - Primary Sound Driver
+12:13:35.071 [INFO ] AudioEngine:   - Speakers (Plantronics HD1)
+12:13:35.071 [INFO ] AudioEngine:   - Speakers (Realtek(R) Audio)
+12:13:35.071 [INFO ] AudioEngine:   - 27GL850 (NVIDIA High Definition Audio)
+12:13:35.072 [INFO ] AudioEngine: Initializing device manager...
+12:13:35.859 [INFO ] AudioEngine: Current device = Speakers (Plantronics HD1)
+12:13:35.859 [INFO ] AudioEngine: About to call device->start(this)
+12:13:35.859 [INFO ] AudioEngine: device->start(this) called
+12:13:35.859 [INFO ] AudioEngine: Calling deviceManager->addAudioCallback(this)
+12:13:35.859 [INFO ] AudioEngine: addAudioCallback() called
+12:13:35.860 [INFO ] AudioEngine: Updated AudioSettings sample rate to 48000Hz
+12:13:35.860 [INFO ] AudioEngine: Device started @ 48000Hz, buffer 480 samples
+12:13:35.860 [INFO ] MainWindow: deviceOpened = true
+12:13:35.860 [INFO ] MainWindow: Audio device opened successfully
+12:13:35.860 [INFO ] MainWindow: Sample Rate: 48.0 kHz, Buffer Size: 512 samples, Bit Depth: 24-bit, Channels: 0 in / 2 out
+12:13:35.864 [INFO ] MainWindow: Creating DAWLayout...
+12:13:35.865 [INFO ] DAWLayout: Constructor - transport address = 1540655036544
+12:13:35.866 [INFO ] MainWindow: DAWLayout created
+12:13:35.866 [INFO ] MainWindow: Audio engine set in DAWLayout
+12:13:35.867 [INFO ] MainWindow: Starting service verification and startup
+12:13:39.954 [INFO ] MainWindow: OfflineModeManager initialized with ACE-Step client
+12:13:44.043 [INFO ] MainWindow: ACE-Step service availability: UNAVAILABLE
+12:13:44.043 [WARN ] MainWindow: ACE-Step service is not available. AI generation features will be limited.
+12:13:44.043 [INFO ] MainWindow: Service verification complete
+12:13:44.043 [INFO ] MainWindow: Rebuilding audio graph after DAWLayout creation
+12:13:44.043 [INFO ] ProjectAudioGraph: Building graph with 3 tracks
+12:13:44.043 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:13:44.044 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:13:44.044 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:13:44.044 [INFO ] ProjectAudioGraph: Built graph with 0 clip nodes
+12:13:44.044 [INFO ] MainWindow: Audio graph rebuilt with 3 tracks
+12:13:44.055 [INFO ] DAWAI: MainWindow created
+12:13:44.055 [INFO ] DAWAI: APP READY
+12:13:57.664 [INFO ] TimelineView: selectTrack called with trackIndex=0, current selectedTrackIndex=-1
+12:13:57.665 [INFO ] TimelineView: Selected track 0
+12:13:57.665 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=0
+12:13:57.665 [INFO ] TimelineView: repaint called
+12:13:57.665 [INFO ] TimelineView: selectTrack called with trackIndex=0, current selectedTrackIndex=0
+12:13:57.665 [INFO ] TimelineView: Deselected track 0
+12:13:57.665 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=-1
+12:13:57.665 [INFO ] TimelineView: repaint called
+12:13:59.327 [INFO ] TimelineView: selectTrack called with trackIndex=1, current selectedTrackIndex=-1
+12:13:59.327 [INFO ] TimelineView: Selected track 1
+12:13:59.328 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=1
+12:13:59.328 [INFO ] TimelineView: repaint called
+12:13:59.328 [INFO ] TimelineView: selectTrack called with trackIndex=1, current selectedTrackIndex=1
+12:13:59.328 [INFO ] TimelineView: Deselected track 1
+12:13:59.328 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=-1
+12:13:59.328 [INFO ] TimelineView: repaint called
+12:13:59.943 [INFO ] TimelineView: selectTrack called with trackIndex=1, current selectedTrackIndex=-1
+12:13:59.943 [INFO ] TimelineView: Selected track 1
+12:13:59.944 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=1
+12:13:59.944 [INFO ] TimelineView: repaint called
+12:14:11.853 [INFO ] MainWindow: Clip loaded callback fired - rebuilding audio graph
+12:14:11.853 [INFO ] ProjectAudioGraph: Building graph with 3 tracks
+12:14:11.853 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:14:11.854 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:14:11.854 [INFO ] ProjectAudioGraph: Processing clip with source: E:\projects\daw\api_audio\Punk034.mp3
+12:14:11.854 [INFO ] AudioClipPlayer: Created player ID 1
+12:14:11.854 [INFO ] ProjectAudioGraph: Loading audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:14:11.854 [INFO ] AudioClipPlayer: Loading audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:14:11.855 [INFO ] AudioClipPlayer: Reader created - channels=2 length=1324764
+12:14:11.856 [INFO ] AudioClipPlayer: Buffer sized to 1324764 samples
+12:14:11.919 [INFO ] AudioClipPlayer: Read result=success buffer samples=1324764
+12:14:11.919 [INFO ] AudioClipPlayer: Loaded E:\projects\daw\api_audio\Punk034.mp3, samples=1324764, sampleRate=44100, channels=2
+12:14:11.920 [INFO ] ProjectAudioGraph: Successfully loaded audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:14:11.920 [INFO ] AudioClipPlayer: setClipTiming using actual audio buffer size: 1324764
+12:14:11.920 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:14:11.920 [INFO ] ProjectAudioGraph: Built graph with 1 clip nodes
+12:14:11.920 [INFO ] AudioClipPlayer[1]: releaseResources called (NOT clearing audioBuffer)
+12:14:11.921 [INFO ] MainWindow: Audio graph rebuilt with 3 tracks
+12:14:17.745 [INFO ] DAWLayout: updateAudioEngineSelection called
+12:14:17.745 [INFO ] DAWLayout: resetAllClipsToStart called
+12:14:17.745 [INFO ] DAWLayout: Updated audio engine selection - track=1, clips=0
+12:14:17.745 [INFO ] Transport: setPlaying(true)
+12:14:39.943 [INFO ] Transport: setPlaying(false)
+12:14:41.649 [INFO ] TimelineView: selectTrack called with trackIndex=0, current selectedTrackIndex=1
+12:14:41.649 [INFO ] TimelineView: Selected track 0
+12:14:41.649 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=0
+12:14:41.649 [INFO ] TimelineView: repaint called
+12:14:41.650 [INFO ] TimelineView: selectTrack called with trackIndex=0, current selectedTrackIndex=0
+12:14:41.650 [INFO ] TimelineView: Deselected track 0
+12:14:41.650 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=-1
+12:14:41.650 [INFO ] TimelineView: repaint called
+12:14:49.110 [INFO ] TimelineView: selectTrack called with trackIndex=0, current selectedTrackIndex=-1
+12:14:49.110 [INFO ] TimelineView: Selected track 0
+12:14:49.111 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=0
+12:14:49.111 [INFO ] TimelineView: repaint called
+12:15:03.170 [INFO ] MainWindow: Clip loaded callback fired - rebuilding audio graph
+12:15:03.171 [INFO ] ProjectAudioGraph: Building graph with 3 tracks
+12:15:03.171 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:15:03.171 [INFO ] ProjectAudioGraph: Processing clip with source: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:15:03.171 [INFO ] AudioClipPlayer: Created player ID 2
+12:15:03.171 [INFO ] ProjectAudioGraph: Loading audio file: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:15:03.172 [INFO ] AudioClipPlayer: Loading audio file: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:15:03.173 [INFO ] AudioClipPlayer: Reader created - channels=2 length=1324764
+12:15:03.173 [INFO ] AudioClipPlayer: Buffer sized to 1324764 samples
+12:15:03.235 [INFO ] AudioClipPlayer: Read result=success buffer samples=1324764
+12:15:03.235 [INFO ] AudioClipPlayer: Loaded E:\projects\daw\api_audio\Mambobeats-01.mp3, samples=1324764, sampleRate=44100, channels=2
+12:15:03.236 [INFO ] ProjectAudioGraph: Successfully loaded audio file: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:15:03.236 [INFO ] AudioClipPlayer: setClipTiming using actual audio buffer size: 1324764
+12:15:03.236 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:15:03.236 [INFO ] ProjectAudioGraph: Processing clip with source: E:\projects\daw\api_audio\Punk034.mp3
+12:15:03.236 [INFO ] AudioClipPlayer: Created player ID 3
+12:15:03.237 [INFO ] ProjectAudioGraph: Loading audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:15:03.237 [INFO ] AudioClipPlayer: Loading audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:15:03.238 [INFO ] AudioClipPlayer: Reader created - channels=2 length=1324764
+12:15:03.238 [INFO ] AudioClipPlayer: Buffer sized to 1324764 samples
+12:15:03.295 [INFO ] AudioClipPlayer: Read result=success buffer samples=1324764
+12:15:03.295 [INFO ] AudioClipPlayer: Loaded E:\projects\daw\api_audio\Punk034.mp3, samples=1324764, sampleRate=44100, channels=2
+12:15:03.296 [INFO ] ProjectAudioGraph: Successfully loaded audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:15:03.296 [INFO ] AudioClipPlayer: setClipTiming using actual audio buffer size: 1324764
+12:15:03.296 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:15:03.296 [INFO ] ProjectAudioGraph: Built graph with 2 clip nodes
+12:15:03.296 [INFO ] AudioClipPlayer[2]: releaseResources called (NOT clearing audioBuffer)
+12:15:03.297 [INFO ] AudioClipPlayer[3]: releaseResources called (NOT clearing audioBuffer)
+12:15:03.297 [INFO ] MainWindow: Audio graph rebuilt with 3 tracks
+12:15:09.962 [INFO ] TimelineView mouseDown: x=82 y=94 cp=(0,0)
+12:15:09.962 [INFO ] TimelineView: Clicked on clip at track=0, clip=0
+12:15:09.965 [INFO ] DAWLayout: updateAudioEngineSelection called
+12:15:09.965 [INFO ] DAWLayout: resetAllClipsToStart called
+12:15:09.965 [INFO ] DAWLayout: Updated audio engine selection - track=0, clips=1
+12:15:09.965 [INFO ] Transport: setPlaying(true)
+12:15:10.054 [INFO ] Transport: setPlaying(false)
+12:15:12.681 [INFO ] DAWLayout: updateAudioEngineSelection called
+12:15:12.682 [INFO ] DAWLayout: resetAllClipsToStart called
+12:15:12.682 [INFO ] DAWLayout: Updated audio engine selection - track=0, clips=1
+12:15:12.682 [INFO ] Transport: setPlaying(true)
+12:15:29.135 [INFO ] Transport: setPlaying(false)
+12:15:30.706 [INFO ] TimelineView: selectTrack called with trackIndex=2, current selectedTrackIndex=0
+12:15:30.706 [INFO ] TimelineView: Selected track 2
+12:15:30.706 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=2
+12:15:30.706 [INFO ] TimelineView: repaint called
+12:15:30.707 [INFO ] TimelineView: selectTrack called with trackIndex=2, current selectedTrackIndex=2
+12:15:30.707 [INFO ] TimelineView: Deselected track 2
+12:15:30.707 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=-1
+12:15:30.707 [INFO ] TimelineView: repaint called
+12:15:32.722 [INFO ] DAWLayout: updateAudioEngineSelection called
+12:15:32.722 [INFO ] DAWLayout: resetAllClipsToStart called
+12:15:32.722 [INFO ] DAWLayout: Updated audio engine selection - track=-1, clips=0
+12:15:32.722 [INFO ] Transport: setPlaying(true)
+12:15:54.868 [INFO ] Transport: setPlaying(false)
+12:15:55.874 [INFO ] TimelineView: selectTrack called with trackIndex=2, current selectedTrackIndex=-1
+12:15:55.875 [INFO ] TimelineView: Selected track 2
+12:15:55.875 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=2
+12:15:55.875 [INFO ] TimelineView: repaint called
+12:15:56.888 [INFO ] TimelineView: selectTrack called with trackIndex=2, current selectedTrackIndex=2
+12:15:56.889 [INFO ] TimelineView: Deselected track 2
+12:15:56.889 [INFO ] TimelineView: About to repaint, selectedTrackIndex now=-1
+12:15:56.889 [INFO ] TimelineView: repaint called
+12:16:12.752 [INFO ] MainWindow: Clip loaded callback fired - rebuilding audio graph
+12:16:12.752 [INFO ] ProjectAudioGraph: Building graph with 3 tracks
+12:16:12.752 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:16:12.753 [INFO ] ProjectAudioGraph: Processing clip with source: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:16:12.753 [INFO ] AudioClipPlayer: Created player ID 4
+12:16:12.753 [INFO ] ProjectAudioGraph: Loading audio file: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:16:12.753 [INFO ] AudioClipPlayer: Loading audio file: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:16:12.754 [INFO ] AudioClipPlayer: Reader created - channels=2 length=1324764
+12:16:12.754 [INFO ] AudioClipPlayer: Buffer sized to 1324764 samples
+12:16:12.812 [INFO ] AudioClipPlayer: Read result=success buffer samples=1324764
+12:16:12.812 [INFO ] AudioClipPlayer: Loaded E:\projects\daw\api_audio\Mambobeats-01.mp3, samples=1324764, sampleRate=44100, channels=2
+12:16:12.813 [INFO ] ProjectAudioGraph: Successfully loaded audio file: E:\projects\daw\api_audio\Mambobeats-01.mp3
+12:16:12.813 [INFO ] AudioClipPlayer: setClipTiming using actual audio buffer size: 1324764
+12:16:12.813 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:16:12.813 [INFO ] ProjectAudioGraph: Processing clip with source: E:\projects\daw\api_audio\Punk034.mp3
+12:16:12.813 [INFO ] AudioClipPlayer: Created player ID 5
+12:16:12.814 [INFO ] ProjectAudioGraph: Loading audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:16:12.814 [INFO ] AudioClipPlayer: Loading audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:16:12.815 [INFO ] AudioClipPlayer: Reader created - channels=2 length=1324764
+12:16:12.815 [INFO ] AudioClipPlayer: Buffer sized to 1324764 samples
+12:16:12.871 [INFO ] AudioClipPlayer: Read result=success buffer samples=1324764
+12:16:12.871 [INFO ] AudioClipPlayer: Loaded E:\projects\daw\api_audio\Punk034.mp3, samples=1324764, sampleRate=44100, channels=2
+12:16:12.871 [INFO ] ProjectAudioGraph: Successfully loaded audio file: E:\projects\daw\api_audio\Punk034.mp3
+12:16:12.871 [INFO ] AudioClipPlayer: setClipTiming using actual audio buffer size: 1324764
+12:16:12.871 [INFO ] ProjectAudioGraph: Clip has no source file, skipping
+12:16:12.872 [INFO ] ProjectAudioGraph: Processing clip with source: E:\projects\daw\api_audio\Salpia02.mp3
+12:16:12.872 [INFO ] AudioClipPlayer: Created player ID 6
+12:16:12.872 [INFO ] ProjectAudioGraph: Loading audio file: E:\projects\daw\api_audio\Salpia02.mp3
+12:16:12.872 [INFO ] AudioClipPlayer: Loading audio file: E:\projects\daw\api_audio\Salpia02.mp3
+12:16:12.873 [INFO ] AudioClipPlayer: Reader created - channels=2 length=1324764
+12:16:12.873 [INFO ] AudioClipPlayer: Buffer sized to 1324764 samples
+12:16:12.928 [INFO ] AudioClipPlayer: Read result=success buffer samples=1324764
+12:16:12.928 [INFO ] AudioClipPlayer: Loaded E:\projects\daw\api_audio\Salpia02.mp3, samples=1324764, sampleRate=44100, channels=2
+12:16:12.928 [INFO ] ProjectAudioGraph: Successfully loaded audio file: E:\projects\daw\api_audio\Salpia02.mp3
+12:16:12.928 [INFO ] AudioClipPlayer: setClipTiming using actual audio buffer size: 1324764
+12:16:12.929 [INFO ] ProjectAudioGraph: Built graph with 3 clip nodes
+12:16:12.929 [INFO ] AudioClipPlayer[4]: releaseResources called (NOT clearing audioBuffer)
+12:16:12.929 [INFO ] AudioClipPlayer[5]: releaseResources called (NOT clearing audioBuffer)
+12:16:12.930 [INFO ] AudioClipPlayer[6]: releaseResources called (NOT clearing audioBuffer)
+12:16:12.930 [INFO ] MainWindow: Audio graph rebuilt with 3 tracks
+12:16:19.834 [INFO ] DAWLayout: updateAudioEngineSelection called
+12:16:19.834 [INFO ] DAWLayout: resetAllClipsToStart called
+12:16:19.834 [INFO ] DAWLayout: Updated audio engine selection - track=-1, clips=0
+12:16:19.834 [INFO ] Transport: setPlaying(true)
+12:16:39.963 [INFO ] Transport: setPlaying(false)
+12:16:43.290 [INFO ] DAWAI: quit requested
+12:16:43.290 [INFO ] DAWAI: shutdown
+12:16:43.291 [INFO ] AudioEngine: Removed audio callback
+12:16:43.302 [INFO ] AudioClipPlayer[4]: releaseResources called (NOT clearing audioBuffer)
+12:16:43.302 [INFO ] AudioClipPlayer[5]: releaseResources called (NOT clearing audioBuffer)
+12:16:43.302 [INFO ] AudioClipPlayer[6]: releaseResources called (NOT clearing audioBuffer)

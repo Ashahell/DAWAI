@@ -1,0 +1,12 @@
+DAW AI starting...
+Creating MainWindow...
+MainWindow: setUsingNativeTitleBar
+MainWindow: setSize
+MainWindow: creating DAWLayout
+DAWLayout: setSize
+DAWLayout: add label
+DAWLayout: done
+MainWindow: setContentOwned
+MainWindow: done
+Setting visible...
+Window created

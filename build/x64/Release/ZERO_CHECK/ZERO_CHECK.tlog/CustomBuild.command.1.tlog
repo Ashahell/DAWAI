@@ -1,0 +1,10 @@
+^E:\PROJECTS\DAW\DAW-AI\BUILD\CMAKEFILES\47103EF994BBBAA5D28204855CADE281\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/projects/daw/DAW-AI -BE:/projects/daw/DAW-AI/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/projects/daw/DAW-AI/build/DAWAI.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

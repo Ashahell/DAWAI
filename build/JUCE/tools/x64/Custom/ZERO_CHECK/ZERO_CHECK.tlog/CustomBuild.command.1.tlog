@@ -1,0 +1,10 @@
+^E:\PROJECTS\DAW\DAW-AI\BUILD\JUCE\TOOLS\CMAKEFILES\939BCF109C00BC41E1BEA4FEFA90F369\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/projects/daw/DAW-AI/JUCE -BE:/projects/daw/DAW-AI/build/JUCE/tools --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/projects/daw/DAW-AI/build/JUCE/tools/JUCE.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
